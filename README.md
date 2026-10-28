@@ -1,30 +1,40 @@
-# Portfolio template design
+# my-app
 
-*Automatically synced with your [v0.dev](https://v0.dev) deployments*
+A portfolio site template I started from [v0](https://v0.dev) and used as a design reference for my portfolio. The content (name, projects, companies) is still the template's placeholder text.
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/lenxisms-projects/v0-portfolio-template-design)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.dev-black?style=for-the-badge)](https://v0.dev/chat/projects/0INS7N2xMca)
+## What's in it
 
-## Overview
+- Animated heading and a live clock
+- Project cards with a showcase carousel
+- Reveal-on-scroll animations
+- A dot-grid shader background
+- Light/dark theme
 
-This repository will stay in sync with your deployed chats on [v0.dev](https://v0.dev).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.dev](https://v0.dev).
+## Stack
 
-## Deployment
+- Next.js (App Router) + TypeScript
+- Tailwind CSS + shadcn/ui (Radix UI)
+- Motion for animation
+- `@paper-design/shaders-react` for the background shader
 
-Your project is live at:
+## Run it
 
-**[https://vercel.com/lenxisms-projects/v0-portfolio-template-design](https://vercel.com/lenxisms-projects/v0-portfolio-template-design)**
+```bash
+npm install
+npm run dev
+```
 
-## Build your app
+Open [http://localhost:3000](http://localhost:3000).
 
-Continue building your app on:
+## Layout
 
-**[https://v0.dev/chat/projects/0INS7N2xMca](https://v0.dev/chat/projects/0INS7N2xMca)**
-
-## How It Works
-
-1. Create and modify your project using [v0.dev](https://v0.dev)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+```
+app/page.tsx                    the whole page
+components/animated-heading.tsx
+components/live-clock.tsx
+components/project-card.tsx
+components/showcase-carousel.tsx
+components/reveal-on-view.tsx
+components/DotGridShader.tsx
+components/ui/                  shadcn components
+```
